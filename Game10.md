@@ -126,10 +126,10 @@ Indeed, what could be more natural than this move?
 As we can see, the position becomes more complicated with every move, and it’s very tedious to work out any possible options.
 So, let’s think intuitively and limit our analysis to just a few moves.
 Is that really possible? Certainly!
-Firstly, the exchange on square h4 using h6h4 is disadvantageous for Black, as after the responding exchange g2h3, White will take the initiative in this part of the board and will threat a counter-attack.
+Firstly, the exchange on square h4 using h5h4 is disadvantageous for Black, as after the responding exchange g2h3, White will take the initiative in this part of the board and will threaten a counter-attack.
 Secondly, let’s try to assess what White is planning if, instead of exchanging our pieces, we increase the pressure by playing h7h4.
 In this case, exchanging the h3 checker is disadvantageous for White, as it weakens its defence along the ‘h’ vertical.
-However, after 19...h7h4 20.h1h2!, White can close the ‘h’ line and then threat to undermine the h5 piece to reach the h7 square.
+However, after 19...h7h4 20.h1h2!, White can close the ‘h’ line and then threaten to undermine the h5 piece to reach the h7 square.
 Oh, how useful a black checker on h8 would be in this situation!
 
 *19...      h7h4*
@@ -141,7 +141,7 @@ Oh, how useful a black checker on h8 would be in this situation!
 Diagr. 9
 
 I could imagine this position during the game, and I didn’t like it for Black.
-White are most likely close to winning, although the position remains sharp.
+White is most likely close to winning, although the position remains sharp.
 I didn’t want to give White the slightest chance of breaking through to the h7 square.
 Therefore, in diagram 8, Black kept the h7h4 attack in reserve and decided to launch operations in the centre:
 
@@ -174,9 +174,9 @@ It turns out that it is now White, not Black, who are attacking on the right fla
 The position is fragmented, and the forces on both sides still have not come into close contact.
 Therefore, a detailed analysis of the options is almost pointless because of the vast number of possible moves and plans.
 White could start planning an immediate breakthrough via h1h2 & g4h5, but Black could get ahead of White by playing b6a5 right now.
-The presence of the black pieces a3 and e3 deep in White’s rear could make it considerably more difficult to break through on the right flank.
+The presence of the black pieces a3 and e3 deep in White’s territory could make it considerably more difficult to break through on the right flank.
 It is worth bearing in mind that White’s first king will be trapped on a8-c8.
-Perhaps the best decision for White is to eliminate the troublesome black pieces on a3 and e3 by exchanging g2f3 and d1b3, thereby gaining a developmental advantage.
+Perhaps the best decision for White is to eliminate the troublesome black pieces on a3 and e3 by exchanging with g2f3 and d1b3, thereby gaining a developmental advantage.
 
 I would ask the reader to note that I am not presenting any variants, but am thinking conceptually.
 I believe that my arguments are not complicated and will be understandable to many players.
@@ -220,7 +220,7 @@ As the player of the black checkers, I am optimistic about my chances.
 However, there are many examples where, due to some tactical move, the opponent would get the king onto the e8 square with a tempo, and then, on the next move, that king would reap a rich harvest of black checkers.
 Although Black has an extra piece and a significant positional advantage, and White’s pieces are poorly developed, any inaccurate move by either side could lead to disaster.
 
-Let’s return to Diagram 11, in which Black has played h7h5:
+Let’s return to Diagram 11, at which Black played h7h5:
 
 Diagr. 11
 
@@ -230,7 +230,7 @@ So,
 **25.h1h2!      ...**
 
 Kirin finds a third continuation!
-He sacrifices a checker but launches a powerful attack along the ‘h’ vertically.
+He sacrifices a checker but launches a powerful attack along the ‘h’ vertical.
 
 **25...         h5:f5**
 **26.h2h4!      b6a5!**
@@ -326,7 +326,7 @@ There’s no point calculating the variations here, so let’s look at Black’s
 Firstly, it is clear that when the pair of checkers h4&h5 move forward to the h8 square, the black king must control the a8 square in order to maintain the a8–c8 trap.
 This is necessary, but not enough.
 
-Secondly, cannot allow the white king to occupy the b8 square with the pair of checkers on h6&h7.
+Secondly, Black cannot allow the white king to occupy the b8 square with the pair of checkers on h6&h7.
 In this case, for example, the black king could capture the white king on the h8 square, but then, by playing h6h8, White would again get a king and win.
 At best, Black can reach an endgame of 2 white kings versus 1 king and 1 simple checker, but this is a losing position for Black.
 This is a crucial nuance that I did not notice right away.
@@ -469,7 +469,7 @@ All attempts to win break down against Black’s tactical options, for example:
 45.b7b2 c8b7! 46.b2:b8 a1h8 - 1:1;
 45.b7c6 c8c7! 46.c6:c8 a1h8 - 1:1;
 45.b7d5 c8d7! and a1h8 - 1:1;
-45.b7e4 a1h1 46.h7h8 h1e1 - 1:1, similarly for 45.b7f3/b7g2;
+45.b7e4 a1h1 46.h7h8 h1e1 - 1:1, similarly for 45.b7f3 or 45.b7g2;
 45.b7f7 c8b7 - 1:1.
 
 In our game White played:
