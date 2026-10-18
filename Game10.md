@@ -28,6 +28,7 @@ I hope our meeting will finish the book on a fitting note.
 **4.g3h4       g8h7**
 
 Diagr. 1
+![Diagram 1](chapters/Game10/LargeDiagram-001-8.png)
 
 Black has achieved a numerical advantage on the ‘h’ line.
 This fact does not necessarily mean that Black’s position is better. However, this fact should not be completely ignored.
@@ -40,6 +41,7 @@ It’s only the start of the game, and it’s still too early to give advice.
 **6.g2e4       f7g6**
 
 Diagr. 2
+![Diagram 2](chapters/Game10/LargeDiagram-002-12.png)
 
 This move (6.g2e4) is beyond my comprehension.
 White is leaving his right flank even more exposed.
@@ -56,6 +58,7 @@ Black’s subsequent play is natural and requires no comment. Black launches an 
 **13.f3:h3      g7h6**
 
 Diagr. 3
+![Diagram 3](chapters/Game10/LargeDiagram-003-26.png)
 
 Black’s initiative on the flank is gradually gaining momentum; White’s centre lacks mobility, but Kirin shows remarkable composure.
 
@@ -67,6 +70,7 @@ Now, after h6h4, Black is attacking two white pieces at once, so without much th
 **14...         c7f4**
 
 Diagr. 4
+![Diagram 4](chapters/Game10/LargeDiagram-004-28.png)
 
 It is time to consider a few variants, but even without them it is clear that a straightforward attack with the f4 piece does White no good:
 
@@ -77,11 +81,13 @@ It is time to consider a few variants, but even without them it is clear that a 
 *19.c2e4        b6c5!*
 
 Diagr. 5
+![Diagram 5](chapters/Game10/LargeDiagram-005-38.png)
 
 White's clumsy centre is falling apart at the seams, 0:2.
 However, Kirin surely understood the danger of this path. So what did he come up with in diagram 4?
 
 Diagr. 4
+![Diagram 4](chapters/Game10/LargeDiagram-004-28.png)
 
 **15.c4b5!?       ...**
 
@@ -96,6 +102,7 @@ So that's what it's all about! Suddenly, there's a threat of an invasion on squa
 **17.e4:g4     ...**
 
 Diagr. 6
+![Diagram 6](chapters/Game10/LargeDiagram-006-33.png)
 
 Kirin invites Black to play aggressively with 17...h6h4, attacking three of White’s checkers at once.
 However, it turns out that White also attacks two of Black’s checkers in response!
@@ -106,6 +113,7 @@ Let’s look at it:
 *19.b3:b7      ...*
 
 Diagr. 7
+![Diagram 7](chapters/Game10/LargeDiagram-007-37.png)
 
 Black’s position is difficult. Moreover, White is threatening an attack on the centre with c2e4.
 I reached this point during the game and stopped calculating any variants.
@@ -120,6 +128,7 @@ Kirin immediately closes the hole on f2, whilst Black responds by increasing the
 **19.e3f4       ...**
 
 Diagr. 8
+![Diagram 8](chapters/Game10/LargeDiagram-008-37.png)
 
 White has closed the gaps on the f2 and f4 squares and is now tempting Black to play h7h4.
 Indeed, what could be more natural than this move?
@@ -139,6 +148,7 @@ Oh, how useful a black checker on h8 would be in this situation!
 *23.h3:h7   ...*
 
 Diagr. 9
+![Diagram 9](chapters/Game10/LargeDiagram-009-45.png)
 
 I could imagine this position during the game, and I didn’t like it for Black.
 White is most likely close to winning, although the position remains sharp.
@@ -148,6 +158,7 @@ Therefore, in diagram 8, Black kept the h7h4 attack in reserve and decided to la
 **19...         c6e4**
 
 Diagr. 10
+![Diagram 10](chapters/Game10/LargeDiagram-010-38.png)
 
 That move looks pretty good. The black checker has left the c6 square, so White cannot respond d2c3.
 The exchange of checkers after d4c5 may subsequently lead to an attack along the ‘a’ row from Black.
@@ -169,6 +180,7 @@ It seems that it's really time!
 **23.c3:g5      ...**
 
 Diagr. 11
+![Diagram 11](chapters/Game10/LargeDiagram-011-45.png)
 
 It turns out that it is now White, not Black, who are attacking on the right flank!
 The position is fragmented, and the forces on both sides still have not come into close contact.
@@ -206,6 +218,7 @@ Black threatens to win a piece with g7g6 and g6g5.
 *25.h3f5    e8e7!*
 
 Diagr. 12
+![Diagram 12](chapters/Game10/LargeDiagram-012-50.png)
 
 There is a threat of e7e6, and if 26.f5f7 a3a2 Black unexpectedly gets a king.
 That is why deeply advanced checkers are so powerful!
@@ -214,6 +227,7 @@ That is why deeply advanced checkers are so powerful!
 *27.f6e7    b6a5*
 
 Diagr. 13
+![Diagram 13](chapters/Game10/LargeDiagram-013-54.png)
 
 I cannot say objectively whose side this position favours.
 As the player of the black checkers, I am optimistic about my chances.
@@ -223,6 +237,7 @@ Although Black has an extra piece and a significant positional advantage, and Wh
 Let’s return to Diagram 11, at which Black played h7h5:
 
 Diagr. 11
+![Diagram 11](chapters/Game10/LargeDiagram-011-45.png)
 
 So,
 
@@ -242,6 +257,7 @@ Sensing the approaching storm, Black is setting a trap (b6a5) on square b8 for W
 **26.g4h5       ...**
 
 Diagr. 14
+![Diagram 14](chapters/Game10/LargeDiagram-014-51.png)
 
 Kirin had studied my style well enough to correctly guess that I wouldn’t waste a tempo saving the unnecessary h6 piece.
 In such a critical position, tempo is more important!
@@ -259,6 +275,7 @@ Each of us was convinced in our own rightness, though the situation was unpredic
 **28.f2:f4      ...**
 
 Diagr. 15
+![Diagram 15](chapters/Game10/LargeDiagram-015-55.png)
 
 The white checker will now reach the h8 square and promote to a king.
 This king cannot be captured by moves such as e8d7, f8e7, etc.
@@ -272,6 +289,7 @@ Maybe it’s still too early to give way to the younger generation?!
 **29.h7:f7      e3e2**
 
 Diagr. 16
+![Diagram 16](chapters/Game10/LargeDiagram-016-58.png)
 
 Just don’t ask me what options I’ve considered here!
 None at all!
@@ -285,6 +303,7 @@ After that, Black will control the a8 square with its king.
 **31.c2:c4      a5a4**
 
 Diagr. 17
+![Diagram 17](chapters/Game10/LargeDiagram-017-62.png)
 
 Kirin is doing everything in his power.
 Through an exchange, he has removed the piece a3 and set up an a1-c1 trap against Black’s king.
@@ -293,6 +312,7 @@ Now e2f1?? is an immediate loss due to g2f3, so Black plans to break White’s t
 **32.h3h5       a4a3**
 
 Diagr. 18
+![Diagram 18](chapters/Game10/LargeDiagram-018-64.png)
 
 Of course, Black declined to play 32...a4b3??, as after 33.f7g8 the a8-c8 trap no longer works.
 It turns out that the b3 checker is attacked!
@@ -318,6 +338,7 @@ By a lucky chance, the black king is not captured by the white king.
 **35.f8:h2      ...**
 
 Diagr. 19
+![Diagram 19](chapters/Game10/LargeDiagram-019-69.png)
 
 Miraculously avoiding an immediate loss, Black nevertheless came to a difficult endgame.
 Only White has a chance of winning. Moreover, White is risking nothing and can torment its opponent for a long time, hoping for a mistake.
@@ -347,6 +368,7 @@ In the position in Diagram 19, h2b8 is already a threat, so Black reacts immedia
 **37.h5h7       g3e5**
 
 Diagr. 20
+![Diagram 20](chapters/Game10/LargeDiagram-020-74.png)
 
 Both sides play consistently.
 White has pushed its checkers as far forward as possible.
@@ -359,6 +381,7 @@ That is why it was important to occupy the field e5!
 *39.h8:b8       a8:c8*
 
 Diagr. 21
+![Diagram 21](chapters/Game10/LargeDiagram-021-78.png)
 
 Now it is pointless to play h7h8.
 
@@ -377,6 +400,7 @@ Let’s return to diagram 20.
 Kirin tries to reach square b7, but Black prevents this.
 
 Diagr. 22
+![Diagram 22](chapters/Game10/LargeDiagram-022-76.png)
 
 A critical position in the game!
 Do you think White will manage to crack Black's defence?
@@ -389,6 +413,7 @@ The post-match analysis revealed that perhaps the strongest plan for White is to
 *41.h1d5!!      ...*
 
 Diagr. 23
+![Diagram 23](chapters/Game10/LargeDiagram-023-81.png)
 
 It seems as though Black’s pieces are perfectly positioned, but once again there is a zugzwang!
 Black is forced to worsen its position by making moves that favour White.
@@ -399,6 +424,7 @@ On the other hand, Black must keep control of the a8 square at all costs!
 *42.d5c6!       ...*
 
 Diagr. 24
+![Diagram 24](chapters/Game10/LargeDiagram-024-83.png)
 
 Black are pinned to the wall; it’s bad to play 42... b7a8 43.h7h8 - 2:0, zugzwang.
 
@@ -409,6 +435,7 @@ Black aren’t giving up! If 43.c6a8 b2h8 - draw; 43.h7h8 b2c1 - draw!
 *43.c6f3!!      ...*
 
 Diagr. 25
+![Diagram 25](chapters/Game10/LargeDiagram-025-85.png)
 
 A quiet but powerful move, thanks to which White breaks through Black’s defences!
 The white king escapes the counter-attack on b2c1 and now simply threatens h7h8.
@@ -421,6 +448,7 @@ Black still controls squares a1 and h8, but White has once again put its opponen
 *44.f3b7!       ...*
 
 Diagr. 26
+![Diagram 26](chapters/Game10/LargeDiagram-026-87.png)
 
 The black king is in an excellent position, but is forced to give it up.
 
@@ -435,6 +463,7 @@ However, let’s return to the main line of play and to diagram 22.
 How did Kirin play?
 
 Diagr. 22
+![Diagram 22](chapters/Game10/LargeDiagram-022-76.png)
 
 **39.h1h5       ...**
 
@@ -446,6 +475,7 @@ After h6h8, White gets two kings and wins.
 **40.h5f7       b8b2!**
 
 Diagr. 27
+![Diagram 27](chapters/Game10/LargeDiagram-027-80.png)
 
 Black controls all the key squares, and White makes a final effort:
 
@@ -454,6 +484,7 @@ Black controls all the key squares, and White makes a final effort:
 **43.f7b7       a3a1**
 
 Diagr. 28
+![Diagram 28](chapters/Game10/LargeDiagram-028-86.png)
 
 Kirin really was feeling how to win after all!
 White got the position we’d already seen in Diagram 26.
