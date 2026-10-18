@@ -4,7 +4,7 @@ Kirin vs Beginner_2017, 1:1. Checked with **damleo** and `run/model-12.nn`, usin
 
 ## Verdict
 
-The game record is right. The main line matches `Game10.agt` and the Little Golem record `game2554547.pdn` move for move, and every move in the main line and the variations is legal. The diagrams could not be checked: the chapter has 28 diagram labels but no images yet, and `Game10.agt` has no diagram numbers. Appendix B lists the position each label stands for.
+The game record is right. The main line matches `Game10.agt` and the Little Golem record `game2554547.pdn` move for move, and every move in the main line and the variations is legal. All 28 diagrams (31 references, three of them repeats) show the positions they should, kings included.
 
 The endgame analysis, which is the heart of the chapter, is confirmed almost move for move:
 - Diagr.19 is a difficult ending in which only White can win.
@@ -23,7 +23,7 @@ The engine's main addition comes straight out of that pair. In the game White co
 | 4 | Diagr.5: the 15.b1e4? line | "0:2" | The loss comes from 19.c2e4? at the end of the line. After 19.g2h3 White is worse but playing | Error (analysis) |
 | 5 | Diagr.8–10: 19th and 20th moves | 19...h7h4 and 19...h5h4 are worse than 19...c6e4; 20.f4g5!! "flips the game on its head" | All three 19th moves score the same, and Diagr.9 rests on a later mistake. White was not worse before 20.f4g5 | Incorrect assessment |
 
-Details follow, then the smaller points, what the engine confirms, the editorial errata, a move-by-move table and the diagram list.
+Details follow, then the smaller points, what the engine confirms, the editorial errata and a move-by-move table.
 
 ## How to read the numbers
 
@@ -145,17 +145,14 @@ The book then says Black's position was improving until "Kirin finds a brilliant
 
 | Line | Issue | Suggested fix |
 |--:|:--|:--|
-| 482 | The record has one more move, 46...h1e4, before the draw | Add it (`**46.a8:d8   h1e4**`), or leave the game ending on 46.a8:d8 |
-| 375 | `38.h2h1!` is marked `!!` in `Game10.agt` | Make the two agree |
-| 455–464 | The comment on Diagr.28 | See finding 1 |
-| 246–253 | "Tempo is more important" | See finding 2 |
-| 86–96 | 15.c4b5!? and 16...b7b6 | See finding 3 |
-| 73–82 | The 15.b1e4? line | See finding 4 |
-| 124–160 | Diagr.8 to Diagr.10 | See finding 5 |
+| 513 | The record has one more move, 46...h1e4, before the draw | Add it (`**46.a8:d8   h1e4**`), or leave the game ending on 46.a8:d8 |
+| 486–495 | The comment on Diagr.28 | See finding 1 |
+| 262–269 | "Tempo is more important" | See finding 2 |
+| 92–102 | 15.c4b5!? and 16...b7b6 | See finding 3 |
+| 77–87 | The 15.b1e4? line | See finding 4 |
+| 133–171 | Diagr.8 to Diagr.10 | See finding 5 |
 
-The chapter has 31 diagram labels (28 diagrams, three of them shown twice), none with an image yet, and `Game10.agt` has no diagram numbers. Appendix B gives the position each label follows in the text.
-
-## Appendix A: the main line move by move
+## Appendix: the main line move by move
 
 Each number is the engine's evaluation after the move. The last column lists an alternative only where the 2M search rates it at least 0.08 better for the side to move.
 
@@ -209,24 +206,3 @@ Each number is the engine's evaluation after the move. The last column lists an 
 | 46 | a8:d8 | 1.00 | 1.00 | h1e4 | 1.00 | 1.00 |  |
 
 The 50k column is what `damleo eval run/model-12.nn <record>` prints for the moves up to that point, converted as 2·win + draw. The marks are the chapter's. In the ending the 50k search is often short of depth: after 41.h6h8 it reads 1.44 where the 2M search reads 1.75.
-
-## Appendix B: the diagram positions
-
-Where each label stands in the text. "Line" means a variation, not the game.
-
-| Diagr. | Position after | Diagr. | Position after |
-|--:|:--|--:|:--|
-| 1 | 4...g8h7 | 15 | 28.f2:f4 |
-| 2 | 6...f7g6 | 16 | 29...e3e2 |
-| 3 | 13...g7h6 | 17 | 31...a5a4 |
-| 4 | 14...c7f4 | 18 | 32...a4a3 |
-| 5 | 19...b6c5, line 15.b1e4 | 19 | 35.f8:h2 |
-| 6 | 17.e4:g4 | 20 | 37...g3e5 |
-| 7 | 19.b3:b7, line 17...h6h4 | 21 | 39...a8:c8, line 38.h6h8 |
-| 8 | 19.e3f4 | 22 | 38...e5c7 |
-| 9 | 23.h3:h7, line 19...h7h4 | 23 | 41.h1d5, line 39.h6h8 |
-| 10 | 19...c6e4 | 24 | 42.d5c6, same line |
-| 11 | 23.c3:g5 | 25 | 43.c6f3, same line |
-| 12 | 25...e8e7, line 24.g5f6 | 26 | 44.f3b7, same line |
-| 13 | 27...b6a5, same line | 27 | 40...b8b2 |
-| 14 | 26.g4h5 | 28 | 43...a3a1 |
