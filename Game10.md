@@ -116,8 +116,8 @@ Therefore, in diagram 6, Black moves away from a potential strike by White.
 
 Kirin immediately closes the hole on f2, whilst Black responds by increasing the pressure along the ‘h’ line.
 
-**18....        h8h7**
-**19.e3f4       ...**.
+**18...        h8h7**
+**19.e3f4       ...**
 
 Diagr. 8
 
@@ -164,9 +164,9 @@ When you see moves like that, you realise it’s time to give way to the younger
 
 It seems that it's really time!
 
-**22...         e5:e3**
-**23.d2c3       h5:f5**
-**24.c3:g5      ...**
+**21...         e5:e3**
+**22.d2c3       h5:f5**
+**23.c3:g5      ...**
 
 Diagr. 11
 
@@ -184,34 +184,34 @@ I believe that my arguments are not complicated and will be understandable to ma
 However, Black doesn't want a quiet game!
 Black doesn't want to lose the pieces a3 and e3 and begins deliberately to complicate the position more and more.
 Why? Black was secretly hoping that White would not be able to withstand the pressure and the problems that were snowballing.
-Of course, I realised that such a strategy was extremely risky and that it would be better to play calmly 24...b6a5.
+Of course, I realised that such a strategy was extremely risky and that it would be better to play calmly 23...b6a5.
 However, I don’t sit down at the board for my own safety :).
 
 The battle of the characters continued!
 
-**24...         h7h5!?**
+**23...         h7h5!?**
 
 Black starts to pester the white checkers and won’t leave them in peace.
 White already has several possible responses, but considering them requires a lot of time and effort.
 
-Perhaps Kirin did not like the move 25.h3f5 because of the exchange 25...d6e5 26.f5:d5 h5:f5.
+Perhaps Kirin did not like the move 24.h3f5 because of the exchange 24...d6e5 25.f5:d5 h5:f5.
 Black have consolidated on the problematic flank; the checker on e3 is very strong, whilst White’s single checker on d5 poses no threat because White are lagging behind in development.
 
 I suppose my partner was also considering the continuation
 
-*25.g5f6    f8g7!*
+*24.g5f6    f8g7!*
 
 Black threatens to win a piece with g7g6 and g6g5.
 
-*26.h3f5    e8e7!*
+*25.h3f5    e8e7!*
 
 Diagr. 12
 
-There is a threat of e7e6, and if 27.f5f7 a3a2 Black unexpectedly gets a king.
+There is a threat of e7e6, and if 26.f5f7 a3a2 Black unexpectedly gets a king.
 That is why deeply advanced checkers are so powerful!
 
-*27.f5e6    e7:e5*
-*28.f6e7    b6a5*
+*26.f5e6    e7:e5*
+*27.f6e7    b6a5*
 
 Diagr. 13
 
@@ -226,20 +226,20 @@ Diagr. 11
 
 So,
 
-**24...         h7h5!?**
-**25.h1h2!      ...**
+**23...         h7h5!?**
+**24.h1h2!      ...**
 
 Kirin finds a third continuation!
 He sacrifices a checker but launches a powerful attack along the ‘h’ vertical.
 
-**25...         h5:f5**
-**26.h2h4!      b6a5!**
+**24...         h5:f5**
+**25.h2h4!      b6a5!**
 
 Naturally, it was not in White’s interest to exchange pieces with the move g4h5, as it is necessary to keep a large number of own pieces on the flank in order to form a column.
 The h6 checker is doomed, so exchanging this piece is disadvantageous for White.
 Sensing the approaching storm, Black is setting a trap (b6a5) on square b8 for White’s first king.
 
-**27.g4h5       ...**
+**26.g4h5       ...**
 
 Diagr. 14
 
@@ -254,9 +254,9 @@ Black’s plan seems mad: to sacrifice three (!) checkers, but to try to get a k
 
 Each of us was convinced in our own rightness, though the situation was unpredictable.
 
-**27...         f5f4!**
-**28.h5:h7      f4f3!**
-**29.f2:f4      ...**
+**26...         f5f4!**
+**27.h5:h7      f4f3!**
+**28.f2:f4      ...**
 
 Diagr. 15
 
@@ -264,25 +264,25 @@ The white checker will now reach the h8 square and promote to a king.
 This king cannot be captured by moves such as e8d7, f8e7, etc.
 Therefore, Black have prepared one more sacrifice:
 
-**29...         f8g7!!**
+**28...         f8g7!!**
 
 It’s hard to describe the emotional high you feel when making moves like these!
 Maybe it’s still too early to give way to the younger generation?!
 
-**30.h7:f7      e3e2**
+**29.h7:f7      e3e2**
 
 Diagr. 16
 
 Just don’t ask me what options I’ve considered here!
 None at all!
-I simply want to get the king, maintain the a8–c8 trap and attack along the ‘a’ line.
+I simply want to get the king, maintain the a8-c8 trap and attack along the ‘a’ line.
 I’ve left the solution to all the problems to White.
 
 Most importantly: the future white king can now be captured after e8d7.
 After that, Black will control the a8 square with its king.
 
-**31.d1b3!      a3:c3**
-**32.c2:c4      a5a4**
+**30.d1b3!      a3:c3**
+**31.c2:c4      a5a4**
 
 Diagr. 17
 
@@ -290,18 +290,18 @@ Kirin is doing everything in his power.
 Through an exchange, he has removed the piece a3 and set up an a1-c1 trap against Black’s king.
 Now e2f1?? is an immediate loss due to g2f3, so Black plans to break White’s trap using the piece on a4.
 
-**33.h3h5       a4a3**
+**32.h3h5       a4a3**
 
 Diagr. 18
 
-Of course, Black declined to play 33...a4b3??, as after 34.f7g8 the a8-c8 trap no longer works.
+Of course, Black declined to play 32...a4b3??, as after 33.f7g8 the a8-c8 trap no longer works.
 It turns out that the b3 checker is attacked!
 
 I remember the position in Diagram 18 as if it were a nightmare.
 I’d done everything, prepared everything; I’m threatening to play a3b2, White’s trap has been broken, Black is getting the king...
 But suddenly...
 
-**34.a1a2!!     ...**
+**33.a1a2!!     ...**
 
 No, guys, it’s time to finish all this.
 My heart rate’s shot up to 130 beats per minute, and my vision’s all blurry.
@@ -309,13 +309,13 @@ How many times have I executed that move myself, how many times received it in r
 At this point, by applying the majority rule, White gets the king.
 I didn’t look at the white king’s future trajectory.
 
-**34...         a3:a1**
-**35.f7f8       a1:a4**
+**33...         a3:a1**
+**34.f7f8       a1:a4**
 
 Luck was on Black’s side after all!
 By a lucky chance, the black king is not captured by the white king.
 
-**36.f8:h2      ...**
+**35.f8:h2      ...**
 
 Diagr. 19
 
@@ -323,7 +323,7 @@ Miraculously avoiding an immediate loss, Black nevertheless came to a difficult 
 Only White has a chance of winning. Moreover, White is risking nothing and can torment its opponent for a long time, hoping for a mistake.
 There’s no point calculating the variations here, so let’s look at Black’s defensive method.
 
-Firstly, it is clear that when the pair of checkers h4&h5 move forward to the h8 square, the black king must control the a8 square in order to maintain the a8–c8 trap.
+Firstly, it is clear that when the pair of checkers h4&h5 move forward to the h8 square, the black king must control the a8 square in order to maintain the a8-c8 trap.
 This is necessary, but not enough.
 
 Secondly, Black cannot allow the white king to occupy the b8 square with the pair of checkers on h6&h7.
@@ -335,16 +335,16 @@ I ask the reader to verify everything written above independently.
 Thirdly, if the white king lands on b7 with h6&h7 pieces, it can also be fatal for Black.
 Why?
 The matter is that after this, the white king moves b7b8 and so on, as in point 2.
-If, at this point, with the white king on b7, Black moves its king to b8, then after the retreat b7b1, Black will be forced either to give up the b8 square or to break the trap along the a8–c8 line.
+If, at this point, with the white king on b7, Black moves its king to b8, then after the retreat b7b1, Black will be forced either to give up the b8 square or to break the trap along the a8-c8 line.
 
 Therefore, we conclude that Black must control the squares a8, b8 and b7.
 White, for its part, can calmly strengthen its position and expect that Black will be unable to withstand the pressure, trying to fend off all these threats.
 
 In the position in Diagram 19, h2b8 is already a threat, so Black reacts immediately.
 
-**36...         a4f4!**
-**37.h4h6       f4g3**
-**38.h5h7       g3e5**
+**35...         a4f4!**
+**36.h4h6       f4g3**
+**37.h5h7       g3e5**
 
 Diagr. 20
 
@@ -352,27 +352,27 @@ Both sides play consistently.
 White has pushed its checkers as far forward as possible.
 Black has blocked the invasion on b8 and, by occupying the e5 square, has neutralised the straightforward continuation h6h8:
 
-*39.h6h8        e5a1*
+*38.h6h8        e5a1*
 
 That is why it was important to occupy the field e5!
 
-*40.h8:b8       a8:c8*
+*39.h8:b8       a8:c8*
 
 Diagr. 21
 
 Now it is pointless to play h7h8.
 
-*41.h2h1        ...*
+*40.h2h1        ...*
 
-Another attempt by White. What if Black plays 41...a1a8?? 42.h7h8 – 2:0 because of the thing called ‘zugzwang’ (from German 'compulsion to move').
+Another attempt by White. What if Black plays 40...a1a8?? 41.h7h8 - 2:0 because of the thing called ‘zugzwang’ (from German 'compulsion to move').
 What is ‘zugzwang’?
 This term is well known to chess players and describes a situation when any legal move will worsen your position.
 
-*41...          a1h8*, draw - zugzwang.
+*40...          a1h8*, draw - zugzwang.
 
 Let’s return to diagram 20.
 
-**39.h2h1!       e5c7**
+**38.h2h1!       e5c7**
 
 Kirin tries to reach square b7, but Black prevents this.
 
@@ -384,50 +384,50 @@ Place your bets, gentlemen!
 Now we need to consider a few options.
 The post-match analysis revealed that perhaps the strongest plan for White is to restrict the black king in the following way:
 
-*40.h6h8        c7c6*
-*41.h8:b8       a8:c8*
-*42.h1d5!!      ...*
+*39.h6h8        c7c6*
+*40.h8:b8       a8:c8*
+*41.h1d5!!      ...*
 
 Diagr. 23
 
 It seems as though Black’s pieces are perfectly positioned, but once again there is a zugzwang!
 Black is forced to worsen its position by making moves that favour White.
-After 42... c6a8 43.h7h8 - 2:0; 42... c6c3 43.h7h8 - 2:0.
+After 41... c6a8 42.h7h8 - 2:0; 41... c6c3 42.h7h8 - 2:0.
 On the other hand, Black must keep control of the a8 square at all costs!
 
-*42...          c6b7*
-*43.d5c6!       ...*
+*41...          c6b7*
+*42.d5c6!       ...*
 
 Diagr. 24
 
-Black are pinned to the wall; it’s bad to play 43... b7a8 44.h7h8 – 2:0, zugzwang.
+Black are pinned to the wall; it’s bad to play 42... b7a8 43.h7h8 - 2:0, zugzwang.
 
-*43...          b7b2!*
+*42...          b7b2!*
 
-Black aren’t giving up! If 44.c6a8 b2h8 - draw; 44.h7h8 b2c1 - draw!
+Black aren’t giving up! If 43.c6a8 b2h8 - draw; 43.h7h8 b2c1 - draw!
 
-*44.c6f3!!      ...*
+*43.c6f3!!      ...*
 
 Diagr. 25
 
 A quiet but powerful move, thanks to which White breaks through Black’s defences!
 The white king escapes the counter-attack on b2c1 and now simply threatens h7h8.
-The main point is that Black cannot play 44...b2b7 45.f3f7! – 2:0.
+The main point is that Black cannot play 43...b2b7 44.f3f7! - 2:0.
 
-*44...          b2a1*
+*43...          b2a1*
 
 Black still controls squares a1 and h8, but White has once again put its opponent in zugzwang:
 
-*45.f3b7!       ...*
+*44.f3b7!       ...*
 
 Diagr. 26
 
 The black king is in an excellent position, but is forced to give it up.
 
 Nothing helps now.
-45... c8c7 46.b7:g7 and the white king blocks the black king’s path to the h8 square – 2:0;
-45... a1a8 46.b7b8 – 2:0;
-45... a1e5 46.h7h8 e5b8 47.b7c7 – 2:0.
+44... c8c7 45.b7:g7 and the white king blocks the black king’s path to the h8 square - 2:0;
+44... a1a8 45.b7b8 - 2:0;
+44... a1e5 45.h7h8 e5b8 46.b7c7 - 2:0.
 
 White wins in all variations, and I recommend the reader verify this for themselves.
 
@@ -436,22 +436,22 @@ How did Kirin play?
 
 Diagr. 22
 
-**40.h1h5       ...**
+**39.h1h5       ...**
 
 As you can see, White wants to reach the b7 square via the 7th row!
 Black must bear in mind that, with the white king on f7, there is no sense in capturing it by way of c8b7.
 After h6h8, White gets two kings and wins.
 
-**40....        c7b8**
-**41.h5f7       b8b2!**
+**39...        c7b8**
+**40.h5f7       b8b2!**
 
 Diagr. 27
 
 Black controls all the key squares, and White makes a final effort:
 
-**42.h6h8       b2a3!**
-**43.h8:b8      a8:c8**
-**44.f7b7       a3a1**
+**41.h6h8       b2a3!**
+**42.h8:b8      a8:c8**
+**43.f7b7       a3a1**
 
 Diagr. 28
 
@@ -466,20 +466,20 @@ The outcome of this game hung by such a fine thread!
 White cannot pass the move to Black in Diagram 28.
 All attempts to win break down against Black’s tactical options, for example:
 
-45.b7b2 c8b7! 46.b2:b8 a1h8 - 1:1;
-45.b7c6 c8c7! 46.c6:c8 a1h8 - 1:1;
-45.b7d5 c8d7! and a1h8 - 1:1;
-45.b7e4 a1h1 46.h7h8 h1e1 - 1:1, similarly for 45.b7f3 or 45.b7g2;
-45.b7f7 c8b7 - 1:1.
+44.b7b2 c8b7! 45.b2:b8 a1h8 - 1:1;
+44.b7c6 c8c7! 45.c6:c8 a1h8 - 1:1;
+44.b7d5 c8d7! and a1h8 - 1:1;
+44.b7e4 a1h1 45.h7h8 h1e1 - 1:1, similarly for 44.b7f3 or 44.b7g2;
+44.b7f7 c8b7 - 1:1.
 
 In our game White played:
 
-**45.b7h1       a1h8**
+**44.b7h1       a1h8**
 
 Well, in this instance, zugzwang is in Black’s favour.
 
-**46.h1a8       h8:h1**
-**47.a8:d8.**
+**45.h1a8       h8:h1**
+**46.a8:d8**
 
 Draw! 1:1.
 

@@ -6,8 +6,6 @@ Kirin vs Beginner_2017, 1:1. Checked with **damleo** and `run/model-12.nn`, usin
 
 The game record is right. The main line matches `Game10.agt` and the Little Golem record `game2554547.pdn` move for move, and every move in the main line and the variations is legal. The diagrams could not be checked: the chapter has 28 diagram labels but no images yet, and `Game10.agt` has no diagram numbers. Appendix B lists the position each label stands for.
 
-**Move numbers.** From 21...e5:e3 (line 167) to the end, every move number in the chapter is one too high, in the move lines and in the prose. This report uses the record's numbers throughout, so its 43.f7b7 is the chapter's `44.f7b7`. The errata list every place.
-
 The endgame analysis, which is the heart of the chapter, is confirmed almost move for move:
 - Diagr.19 is a difficult ending in which only White can win.
 - 38.h6h8 is neutralised by 38...e5a1.
@@ -19,8 +17,8 @@ The engine's main addition comes straight out of that pair. In the game White co
 
 | # | Where | The book says | The engine says | Kind |
 |--:|:--|:--|:--|:--|
-| 1 | 43.f7b7 (printed `44.`), Diagr.28 | "Kirin really was feeling how to win"; the draw follows because White is to move | 43.f7d5! wins: 43...a3a1 44.d5b7 is Diagr.26 with Black to move | Missed opportunity (White), omission |
-| 2 | Diagr.14: 26...f5f4! (printed `27...`) | Tempo matters more than the h6 man | 26...h6g5 keeps the game level (1.06). After 26...f5f4 White is clearly better (1.50), and the hard ending follows | Incorrect assessment |
+| 1 | 43.f7b7, Diagr.28 | "Kirin really was feeling how to win"; the draw follows because White is to move | 43.f7d5! wins: 43...a3a1 44.d5b7 is Diagr.26 with Black to move | Missed opportunity (White), omission |
+| 2 | Diagr.14: 26...f5f4! | Tempo matters more than the h6 man | 26...h6g5 keeps the game level (1.06). After 26...f5f4 White is clearly better (1.50), and the hard ending follows | Incorrect assessment |
 | 3 | 15.c4b5!?, 16...b7b6 | A clever reply to the problem of Diagr.4 | 15.c4b5 is no better than the rejected 15.b1e4 (0.61 against 0.69; 15.g2g3 is 0.93). 16...d5c4! would have kept Black a man up | Incorrect assessment, missed opportunity (Black) |
 | 4 | Diagr.5: the 15.b1e4? line | "0:2" | The loss comes from 19.c2e4? at the end of the line. After 19.g2h3 White is worse but playing | Error (analysis) |
 | 5 | Diagr.8–10: 19th and 20th moves | 19...h7h4 and 19...h5h4 are worse than 19...c6e4; 20.f4g5!! "flips the game on its head" | All three 19th moves score the same, and Diagr.9 rests on a later mistake. White was not worse before 20.f4g5 | Incorrect assessment |
@@ -147,14 +145,8 @@ The book then says Black's position was improving until "Kirin finds a brilliant
 
 | Line | Issue | Suggested fix |
 |--:|:--|:--|
-| 167–482 | From `22... e5:e3` on, every move number is one too high: the record's 21st move pair is 21.d3e4 e5:e3. This covers the move lines and the prose on lines 187, 197, 210, 297, 367, 395, 403, 407, 415, 428–430 and 469–473 | Subtract one from every number from line 167 on (21...e5:e3, 22.d2c3 h5:f5 … 46.a8:d8) |
-| 119 | `18....` has four dots | `18...` |
-| 120 | A stray full stop after the bold line `**19.e3f4 ...**.` | Remove it |
-| 445 | `40....` has four dots | `39...` once renumbered |
-| 482 | `**47.a8:d8.**` has a full stop inside the bold. The record also has a last move, 46...h1e4, before the draw | `**46.a8:d8   h1e4**`, or drop the full stop |
-| 375 | 38.h2h1 (printed `39.h2h1!`) is marked `!!` in `Game10.agt` | Make the two agree |
-| 178, 253, 290, 297 | "a8-c8" and "a1-c1" use a hyphen; lines 278, 326 and 338 write "a8–c8" with an en dash | Pick one |
-| 395, 407, 469–473 | A result after a move is written " - 2:0" here, but " – 2:0" on lines 367, 403, 415 and 428–430 | Pick one |
+| 482 | The record has one more move, 46...h1e4, before the draw | Add it (`**46.a8:d8   h1e4**`), or leave the game ending on 46.a8:d8 |
+| 375 | `38.h2h1!` is marked `!!` in `Game10.agt` | Make the two agree |
 | 455–464 | The comment on Diagr.28 | See finding 1 |
 | 246–253 | "Tempo is more important" | See finding 2 |
 | 86–96 | 15.c4b5!? and 16...b7b6 | See finding 3 |
@@ -165,7 +157,7 @@ The chapter has 31 diagram labels (28 diagrams, three of them shown twice), none
 
 ## Appendix A: the main line move by move
 
-Each number is the engine's evaluation after the move. The last column lists an alternative only where the 2M search rates it at least 0.08 better for the side to move. Move numbers follow the record.
+Each number is the engine's evaluation after the move. The last column lists an alternative only where the 2M search rates it at least 0.08 better for the side to move.
 
 | No. | White | 50k | 2M | Black | 50k | 2M | Engine prefers |
 |---:|:---|---:|---:|:---|---:|---:|:---|
@@ -220,7 +212,7 @@ The 50k column is what `damleo eval run/model-12.nn <record>` prints for the mov
 
 ## Appendix B: the diagram positions
 
-Where each label stands in the text, by the record's numbering. "Line" means a variation, not the game.
+Where each label stands in the text. "Line" means a variation, not the game.
 
 | Diagr. | Position after | Diagr. | Position after |
 |--:|:--|--:|:--|
