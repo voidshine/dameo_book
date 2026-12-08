@@ -93,12 +93,7 @@ Diagr. 5
 White threatens c3e5, so at this point I considered only the bulletproof 10...e8e7.  
 Note that after 10...e8e7, the dashing cavalry attack c3e5 & d4f6 fails for White, because the prospective white king is lost on b8, leaving Black with an extra piece.  
 The reader can easily verify this.  
-Also, after 10...e8e7, 11.e2e5? e7c5! loses for White, leaving White in a bad position in all lines.  
-I will not give these variations here — once again, the reader can double-check this for themselves.  
-Yet Mojmir Hanes is a player of high enough caliber to foresee these unfavorable lines.  
-How can he answer after 10...e8e7?  
-It turns out that it is not easy for White to continue the offensive, as Black's rear and the 8th rank are well fortified, while White's weak left flank is vulnerable to attack.  
-Black threatens b6a5 with an attack along the a-file.  
+Also, after 10...e8e7, 11.e2e5?! b6a5! it turns out that it is not easy for White to continue the offensive, as Black's rear and the 8th rank are well fortified, while White's weak left flank is vulnerable to attack.  
 The position hardly lends itself to an exact evaluation, yet 11.c1b2 seems to be the calmest and most suitable move for White.  
 What is its point?  
 
