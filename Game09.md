@@ -152,7 +152,7 @@ However, let us return to the main line of the game and diagram 5.
 
 Diagr. 5  
 
-So, as we can see, the tenacious 10...e8-e7 leads to a very tough, grinding battle where it's easy to slip up.  
+So, as we can see, the tenacious 10...e8e7 leads to a very tough, grinding battle where it's easy to slip up.  
 But what might an attentive reader have noticed in the comments above?  
 It is about the weakness of the light squares in White's position!  
 Take another look at Diagram 5.  
