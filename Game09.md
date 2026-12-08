@@ -1,6 +1,6 @@
 <link rel="stylesheet" type="text/css" href="styles.css">
 
-## GAME №7  
+## GAME №9  
 Mojmir Hanes vs Beginner_2017  
 littlegolem.net  
 Tournament: draughts.ld.DAMEO  
