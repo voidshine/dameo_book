@@ -143,7 +143,7 @@ The white piece on b6 appears lost after a8a7 and a6a5, yet White unexpectedly s
 
 Diagr. 9  
 
-The funniest part is that it’s the doomed b6 checker that delivers the decisive blow!
+The funniest part is that it’s the doomed b6 checker that delivers the decisive blow!  
 Black can trap the white king, but remains a piece down.  
 White holds strong chances for a win.  
 Given this, in diagram 8, instead of 16...a8a7?, it is better for Black to play 16...a6b5, make a 2-for-2 exchange, and achieve an approximately equal position.  
