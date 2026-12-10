@@ -127,7 +127,7 @@ Obviously, this move is indispensable.
 Now, against c6c4, White has the counter-strike c3e5.  
 The position holds numerous possibilities for both sides; let us examine one of the critical continuations:
 
-*14...          e6d5* (Black completely prevents the c3-e5 blow)  
+*14...          e6d5* (Black completely prevents the c3e5 blow)  
 *15.b4b5        a5a4*  
 *16.b5b6        ...*  
 
