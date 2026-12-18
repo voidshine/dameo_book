@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@media print {
+    body {
+        column-count: 2;
+    }
+}
+
+.all {
+    max-width: fit-content;
+}
+
+.container {
+    display: flex;
+    flex-flow: row wrap;
+    max-width: fit-content;     /* prevent div with background from extending all the way to the right */
+    padding: 20px;
+    gap: 15px;      /* spaces out the contained moves without having to put padding on them */
+}
+
+.move {
+    display: flex;
+    flex-flow: column nowrap;
+    /* border: 1px solid black; */
+    page-break-inside: avoid;
+    align-items: left;
+}
+.move p {
+    display: flex;
+    font-weight: bold;
+}
+.move img {
+    /* This makes diagrams a little less awkward when the move label is long,
+       for example a long capture like '74. C1xC4xH4xH2xA2' */
+    align-self: center;
+}
+
+.comment {
+    font-size: 1.5em;
+}
+
+.diagram {
+    width: 128px;
+}        
+.diagram-large {
+    width: 768px;
+}
+
+.depthline {
+    /* border: 2px solid red; */
+    padding: 10px;
+    /* Avoiding page breaks on the whole depthline uses a little more paper but makes the flow very clear. */
+    page-break-inside: avoid;
+}
+
+.depth0 {
+    background-color: #fff;
+}
+.depth1 {
+    background-color: #ddd;
+}
+.depth2 {
+    background-color: #aaa;
+}
+.depth3 {
+    background-color: #666;
+}
+.depth4 {
+    background-color: #444;
+}
+
+hr {
+    border: none;
+    background-color: black;
+    height: 2px;
+}
+
+.indenter {
+    display: inline-block;
+    border-top: 2px solid black;
+    border-right: 2px solid black;
+    width: 4px;
+    height: 4px;
+    position: relative;
+    top: -21px;
+    left: -6px;
+}
+
+.final-score {
+    font-size: 2em;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="all">
+<div class="depthline" style="margin-left: 0px; border-left: 0px solid black;">
+<div class="container depth0"><div id="diagram-SmallDiagram-001-0.png" class="move">
+<p>0. Start</p>
+<a href="#diagram-SmallDiagram-001-0.png">
+<img class="diagram" src="SmallDiagram-001-0.png" alt="1-Start">
+</a>
+</div>
+<div id="diagram-SmallDiagram-002-1.png" class="move">
+<p>1. G1-G3</p>
+<a href="#diagram-SmallDiagram-002-1.png">
+<img class="diagram" src="SmallDiagram-002-1.png" alt="2-G1G3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-003-2.png" class="move">
+<p>2. G8-H7</p>
+<a href="#diagram-SmallDiagram-003-2.png">
+<img class="diagram" src="SmallDiagram-003-2.png" alt="3-G8H7">
+</a>
+</div>
+<div id="diagram-SmallDiagram-004-3.png" class="move">
+<p>3. D1-B3</p>
+<a href="#diagram-SmallDiagram-004-3.png">
+<img class="diagram" src="SmallDiagram-004-3.png" alt="4-D1B3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-005-4.png" class="move">
+<p>4. B8-B6</p>
+<a href="#diagram-SmallDiagram-005-4.png">
+<img class="diagram" src="SmallDiagram-005-4.png" alt="5-B8B6">
+</a>
+</div>
+<div id="diagram-SmallDiagram-006-5.png" class="move">
+<p>5. D2-B4</p>
+<a href="#diagram-SmallDiagram-006-5.png">
+<img class="diagram" src="SmallDiagram-006-5.png" alt="6-D2B4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-007-6.png" class="move">
+<p>6. D8-A5</p>
+<a href="#diagram-SmallDiagram-007-6.png">
+<img class="diagram" src="SmallDiagram-007-6.png" alt="7-D8A5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-008-7.png" class="move">
+<p>7. E1-E4</p>
+<a href="#diagram-SmallDiagram-008-7.png">
+<img class="diagram" src="SmallDiagram-008-7.png" alt="8-E1E4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-009-8.png" class="move">
+<p>8. E7-E5</p>
+<a href="#diagram-SmallDiagram-009-8.png">
+<img class="diagram" src="SmallDiagram-009-8.png" alt="9-E7E5">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-009-8.png">
+<img class="diagram-large" src="LargeDiagram-001-8.png" alt="large:1-E7E5">
+</a>
+<div class="container depth0"><div id="diagram-SmallDiagram-010-9.png" class="move">
+<p>9. B1-A2</p>
+<a href="#diagram-SmallDiagram-010-9.png">
+<img class="diagram" src="SmallDiagram-010-9.png" alt="10-B1A2">
+</a>
+</div>
+<div id="diagram-SmallDiagram-011-10.png" class="move">
+<p>10. B7-A6</p>
+<a href="#diagram-SmallDiagram-011-10.png">
+<img class="diagram" src="SmallDiagram-011-10.png" alt="11-B7A6">
+</a>
+</div>
+<div id="diagram-SmallDiagram-012-11.png" class="move">
+<p>11. C2-A4</p>
+<a href="#diagram-SmallDiagram-012-11.png">
+<img class="diagram" src="SmallDiagram-012-11.png" alt="12-C2A4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-013-12.png" class="move">
+<p>12. A5xA3</p>
+<a href="#diagram-SmallDiagram-013-12.png">
+<img class="diagram" src="SmallDiagram-013-12.png" alt="13-A5xA3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-014-13.png" class="move">
+<p>13. A2xA4</p>
+<a href="#diagram-SmallDiagram-014-13.png">
+<img class="diagram" src="SmallDiagram-014-13.png" alt="14-A2xA4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-015-14.png" class="move">
+<p>14. C7-A5</p>
+<a href="#diagram-SmallDiagram-015-14.png">
+<img class="diagram" src="SmallDiagram-015-14.png" alt="15-C7A5">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-015-14.png">
+<img class="diagram-large" src="LargeDiagram-002-14.png" alt="large:2-C7A5">
+</a>
+<div class="container depth0"><div id="diagram-SmallDiagram-016-15.png" class="move">
+<p>15. B2-D4!??!</p>
+<a href="#diagram-SmallDiagram-016-15.png">
+<img class="diagram" src="SmallDiagram-016-15.png" alt="16-B2D4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-017-16.png" class="move">
+<p>16. A5xA3</p>
+<a href="#diagram-SmallDiagram-017-16.png">
+<img class="diagram" src="SmallDiagram-017-16.png" alt="17-A5xA3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-018-17.png" class="move">
+<p>17. D3-F5?!!?</p>
+<a href="#diagram-SmallDiagram-018-17.png">
+<img class="diagram" src="SmallDiagram-018-17.png" alt="18-D3F5">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-018-17.png">
+<img class="diagram-large" src="LargeDiagram-003-17.png" alt="large:3-D3F5">
+</a>
+
+</div>
+<div class="depthline" style="margin-left: 50px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -16px;"></div>
+<div class="container depth1"><div id="diagram-SmallDiagram-019-18.png" class="move">
+<p>18. E5xG5?!</p>
+<a href="#diagram-SmallDiagram-019-18.png">
+<img class="diagram" src="SmallDiagram-019-18.png" alt="19-E5xG5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-020-19.png" class="move">
+<p>19. C3-E5!</p>
+<a href="#diagram-SmallDiagram-020-19.png">
+<img class="diagram" src="SmallDiagram-020-19.png" alt="20-C3E5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-021-20.png" class="move">
+<p>20. A3xC3</p>
+<a href="#diagram-SmallDiagram-021-20.png">
+<img class="diagram" src="SmallDiagram-021-20.png" alt="21-A3xC3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-022-21.png" class="move">
+<p>21. E5xE7xC7xC5</p>
+<a href="#diagram-SmallDiagram-022-21.png">
+<img class="diagram" src="SmallDiagram-022-21.png" alt="22-E5xE7xC7xC5">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-022-21.png">
+<img class="diagram-large" src="LargeDiagram-004-21.png" alt="large:4-E5xE7xC7xC5">
+</a>
+
+</div>
+<div class="depthline" style="margin-left: 0px; border-left: 0px solid black;">
+<div class="container depth0"><div id="diagram-SmallDiagram-023-18.png" class="move">
+<p>18. F6xF4!</p>
+<a href="#diagram-SmallDiagram-023-18.png">
+<img class="diagram" src="SmallDiagram-023-18.png" alt="23-F6xF4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-024-19.png" class="move">
+<p>19. F3xF5xD5</p>
+<a href="#diagram-SmallDiagram-024-19.png">
+<img class="diagram" src="SmallDiagram-024-19.png" alt="24-F3xF5xD5">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-024-19.png">
+<img class="diagram-large" src="LargeDiagram-005-19.png" alt="large:5-F3xF5xD5">
+</a>
+
+</div>
+<div class="depthline" style="margin-left: 50px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -16px;"></div>
+<div class="container depth1"><div id="diagram-SmallDiagram-025-20.png" class="move">
+<p>20. E8-E7</p>
+<a href="#diagram-SmallDiagram-025-20.png">
+<img class="diagram" src="SmallDiagram-025-20.png" alt="25-E8E7">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 100px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -22px;"></div><div class="indenter" style="margin-left: 0px;"></div>
+<div class="container depth2"><div id="diagram-SmallDiagram-026-21.png" class="move">
+<p>21. E2-E5</p>
+<a href="#diagram-SmallDiagram-026-21.png">
+<img class="diagram" src="SmallDiagram-026-21.png" alt="26-E2E5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-027-22.png" class="move">
+<p>22. B6-A5</p>
+<a href="#diagram-SmallDiagram-027-22.png">
+<img class="diagram" src="SmallDiagram-027-22.png" alt="27-B6A5">
+</a>
+</div>
+</div>
+</div>
+<hr style="margin-left: 100px;">
+<div class="depthline" style="margin-left: 100px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -22px;"></div><div class="indenter" style="margin-left: 0px;"></div>
+<div class="container depth2"><div id="diagram-SmallDiagram-028-21.png" class="move">
+<p>21. C1-B2!</p>
+<a href="#diagram-SmallDiagram-028-21.png">
+<img class="diagram" src="SmallDiagram-028-21.png" alt="28-C1B2">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-028-21.png">
+<img class="diagram-large" src="LargeDiagram-006-21.png" alt="large:6-C1B2">
+</a>
+<div class="container depth2"><div id="diagram-SmallDiagram-029-22.png" class="move">
+<p>22. B6-A5!</p>
+<a href="#diagram-SmallDiagram-029-22.png">
+<img class="diagram" src="SmallDiagram-029-22.png" alt="29-B6A5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-030-23.png" class="move">
+<p>23. B3-A4</p>
+<a href="#diagram-SmallDiagram-030-23.png">
+<img class="diagram" src="SmallDiagram-030-23.png" alt="30-B3A4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-031-24.png" class="move">
+<p>24. E7-E5!</p>
+<a href="#diagram-SmallDiagram-031-24.png">
+<img class="diagram" src="SmallDiagram-031-24.png" alt="31-E7E5">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 150px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -28px;"></div><div class="indenter" style="margin-left: 0px;"></div><div class="indenter" style="margin-left: 0px;"></div>
+<div class="container depth3"><div id="diagram-SmallDiagram-032-25.png" class="move">
+<p>25. A4xA2</p>
+<a href="#diagram-SmallDiagram-032-25.png">
+<img class="diagram" src="SmallDiagram-032-25.png" alt="32-A4xA2">
+</a>
+</div>
+<div id="diagram-SmallDiagram-033-26.png" class="move">
+<p>26. E5xC5</p>
+<a href="#diagram-SmallDiagram-033-26.png">
+<img class="diagram" src="SmallDiagram-033-26.png" alt="33-E5xC5">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-033-26.png">
+<img class="diagram-large" src="LargeDiagram-007-26.png" alt="large:7-E5xC5">
+</a>
+<div class="container depth3"><div id="diagram-SmallDiagram-034-27.png" class="move">
+<p>27. E2-D3</p>
+<a href="#diagram-SmallDiagram-034-27.png">
+<img class="diagram" src="SmallDiagram-034-27.png" alt="34-E2D3">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 200px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -34px;"></div><div class="indenter" style="margin-left: 0px;"></div><div class="indenter" style="margin-left: 0px;"></div><div class="indenter" style="margin-left: 0px;"></div>
+<div class="container depth4"><div id="diagram-SmallDiagram-035-28.png" class="move">
+<p>28. E6-D5</p>
+<a href="#diagram-SmallDiagram-035-28.png">
+<img class="diagram" src="SmallDiagram-035-28.png" alt="35-E6D5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-036-29.png" class="move">
+<p>29. B4-B5</p>
+<a href="#diagram-SmallDiagram-036-29.png">
+<img class="diagram" src="SmallDiagram-036-29.png" alt="36-B4B5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-037-30.png" class="move">
+<p>30. A5-A4</p>
+<a href="#diagram-SmallDiagram-037-30.png">
+<img class="diagram" src="SmallDiagram-037-30.png" alt="37-A5A4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-038-31.png" class="move">
+<p>31. B5-B6</p>
+<a href="#diagram-SmallDiagram-038-31.png">
+<img class="diagram" src="SmallDiagram-038-31.png" alt="38-B5B6">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-038-31.png">
+<img class="diagram-large" src="LargeDiagram-008-31.png" alt="large:8-B5B6">
+</a>
+<div class="container depth4"><div id="diagram-SmallDiagram-039-32.png" class="move">
+<p>32. A8-A7?</p>
+<a href="#diagram-SmallDiagram-039-32.png">
+<img class="diagram" src="SmallDiagram-039-32.png" alt="39-A8A7">
+</a>
+</div>
+<div id="diagram-SmallDiagram-040-33.png" class="move">
+<p>33. C3-E5!!</p>
+<a href="#diagram-SmallDiagram-040-33.png">
+<img class="diagram" src="SmallDiagram-040-33.png" alt="40-C3E5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-041-34.png" class="move">
+<p>34. D5xF5</p>
+<a href="#diagram-SmallDiagram-041-34.png">
+<img class="diagram" src="SmallDiagram-041-34.png" alt="41-D5xF5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-042-35.png" class="move">
+<p>35. D3-D5</p>
+<a href="#diagram-SmallDiagram-042-35.png">
+<img class="diagram" src="SmallDiagram-042-35.png" alt="42-D3D5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-043-36.png" class="move">
+<p>36. C5xE5</p>
+<a href="#diagram-SmallDiagram-043-36.png">
+<img class="diagram" src="SmallDiagram-043-36.png" alt="43-C5xE5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-044-37.png" class="move">
+<p>37. E4xE6</p>
+<a href="#diagram-SmallDiagram-044-37.png">
+<img class="diagram" src="SmallDiagram-044-37.png" alt="44-E4xE6">
+</a>
+</div>
+<div id="diagram-SmallDiagram-045-38.png" class="move">
+<p>38. D6xF6</p>
+<a href="#diagram-SmallDiagram-045-38.png">
+<img class="diagram" src="SmallDiagram-045-38.png" alt="45-D6xF6">
+</a>
+</div>
+<div id="diagram-SmallDiagram-046-39.png" class="move">
+<p>39. B6xD6xD8xB8</p>
+<a href="#diagram-SmallDiagram-046-39.png">
+<img class="diagram" src="SmallDiagram-046-39.png" alt="46-B6xD6xD8xB8">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-046-39.png">
+<img class="diagram-large" src="LargeDiagram-009-39.png" alt="large:9-B6xD6xD8xB8">
+</a>
+
+</div>
+<div class="depthline" style="margin-left: 150px; border-left: 2px solid black;">
+<div class="container depth3"><div id="diagram-SmallDiagram-047-28.png" class="move">
+<p>28. C6-C4</p>
+<a href="#diagram-SmallDiagram-047-28.png">
+<img class="diagram" src="SmallDiagram-047-28.png" alt="47-C6C4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-048-29.png" class="move">
+<p>29. C3-E5</p>
+<a href="#diagram-SmallDiagram-048-29.png">
+<img class="diagram" src="SmallDiagram-048-29.png" alt="48-C3E5">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 100px; border-left: 2px solid black;">
+<div class="container depth2"><div id="diagram-SmallDiagram-049-25.png" class="move">
+<p>25. D5xF5??</p>
+<a href="#diagram-SmallDiagram-049-25.png">
+<img class="diagram" src="SmallDiagram-049-25.png" alt="49-D5xF5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-050-26.png" class="move">
+<p>26. D7-D5</p>
+<a href="#diagram-SmallDiagram-050-26.png">
+<img class="diagram" src="SmallDiagram-050-26.png" alt="50-D7D5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-051-27.png" class="move">
+<p>27. A4xA2</p>
+<a href="#diagram-SmallDiagram-051-27.png">
+<img class="diagram" src="SmallDiagram-051-27.png" alt="51-A4xA2">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 150px; border-left: 2px solid black;">
+<div class="indenter" style="margin-left: -28px;"></div><div class="indenter" style="margin-left: 0px;"></div><div class="indenter" style="margin-left: 0px;"></div>
+<div class="container depth3"><div id="diagram-SmallDiagram-052-28.png" class="move">
+<p>28. D5xD3xB3xB1</p>
+<a href="#diagram-SmallDiagram-052-28.png">
+<img class="diagram" src="SmallDiagram-052-28.png" alt="52-D5xD3xB3xB1">
+</a>
+</div>
+<div id="diagram-SmallDiagram-053-29.png" class="move">
+<p>29. A1xC1</p>
+<a href="#diagram-SmallDiagram-053-29.png">
+<img class="diagram" src="SmallDiagram-053-29.png" alt="53-A1xC1">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 100px; border-left: 2px solid black;">
+<div class="container depth2"><div id="diagram-SmallDiagram-054-28.png" class="move">
+<p>28. D5xD3xF3xH3</p>
+<a href="#diagram-SmallDiagram-054-28.png">
+<img class="diagram" src="SmallDiagram-054-28.png" alt="54-D5xD3xF3xH3">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 50px; border-left: 2px solid black;">
+<div class="container depth1"><div id="diagram-SmallDiagram-055-21.png" class="move">
+<p>21. C3-E5</p>
+<a href="#diagram-SmallDiagram-055-21.png">
+<img class="diagram" src="SmallDiagram-055-21.png" alt="55-C3E5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-056-22.png" class="move">
+<p>22. A3xC3</p>
+<a href="#diagram-SmallDiagram-056-22.png">
+<img class="diagram" src="SmallDiagram-056-22.png" alt="56-A3xC3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-057-23.png" class="move">
+<p>23. D4-F6</p>
+<a href="#diagram-SmallDiagram-057-23.png">
+<img class="diagram" src="SmallDiagram-057-23.png" alt="57-D4F6">
+</a>
+</div>
+<div id="diagram-SmallDiagram-058-24.png" class="move">
+<p>24. D6xD4xF4</p>
+<a href="#diagram-SmallDiagram-058-24.png">
+<img class="diagram" src="SmallDiagram-058-24.png" alt="58-D6xD4xF4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-059-25.png" class="move">
+<p>25. F6xD6xD8xB8</p>
+<a href="#diagram-SmallDiagram-059-25.png">
+<img class="diagram" src="SmallDiagram-059-25.png" alt="59-F6xD6xD8xB8">
+</a>
+</div>
+<div id="diagram-SmallDiagram-060-26.png" class="move">
+<p>26. A8xC8</p>
+<a href="#diagram-SmallDiagram-060-26.png">
+<img class="diagram" src="SmallDiagram-060-26.png" alt="60-A8xC8">
+</a>
+</div>
+</div>
+</div>
+<div class="depthline" style="margin-left: 0px; border-left: 0px solid black;">
+<div class="container depth0"><div id="diagram-SmallDiagram-061-20.png" class="move">
+<p>20. D7-B5!!</p>
+<a href="#diagram-SmallDiagram-061-20.png">
+<img class="diagram" src="SmallDiagram-061-20.png" alt="61-D7B5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-062-21.png" class="move">
+<p>21. D5xD7</p>
+<a href="#diagram-SmallDiagram-062-21.png">
+<img class="diagram" src="SmallDiagram-062-21.png" alt="62-D5xD7">
+</a>
+</div>
+<div id="diagram-SmallDiagram-063-22.png" class="move">
+<p>22. A3-B2</p>
+<a href="#diagram-SmallDiagram-063-22.png">
+<img class="diagram" src="SmallDiagram-063-22.png" alt="63-A3B2">
+</a>
+</div>
+<div id="diagram-SmallDiagram-064-23.png" class="move">
+<p>23. B3xB1</p>
+<a href="#diagram-SmallDiagram-064-23.png">
+<img class="diagram" src="SmallDiagram-064-23.png" alt="64-B3xB1">
+</a>
+</div>
+<div id="diagram-SmallDiagram-065-24.png" class="move">
+<p>24. B5xB3xD3xF3xH3</p>
+<a href="#diagram-SmallDiagram-065-24.png">
+<img class="diagram" src="SmallDiagram-065-24.png" alt="65-B5xB3xD3xF3xH3">
+</a>
+</div>
+</div>
+<a href="#diagram-SmallDiagram-065-24.png">
+<img class="diagram-large" src="LargeDiagram-010-24.png" alt="large:10-B5xB3xD3xF3xH3">
+</a>
+<div class="container depth0"><div id="diagram-SmallDiagram-066-25.png" class="move">
+<p>25. G2-G3</p>
+<a href="#diagram-SmallDiagram-066-25.png">
+<img class="diagram" src="SmallDiagram-066-25.png" alt="66-G2G3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-067-26.png" class="move">
+<p>26. H3xF3</p>
+<a href="#diagram-SmallDiagram-067-26.png">
+<img class="diagram" src="SmallDiagram-067-26.png" alt="67-H3xF3">
+</a>
+</div>
+<div id="diagram-SmallDiagram-068-27.png" class="move">
+<p>27. F2xF4</p>
+<a href="#diagram-SmallDiagram-068-27.png">
+<img class="diagram" src="SmallDiagram-068-27.png" alt="68-F2xF4">
+</a>
+</div>
+<div id="diagram-SmallDiagram-069-28.png" class="move">
+<p>28. E8-E7</p>
+<a href="#diagram-SmallDiagram-069-28.png">
+<img class="diagram" src="SmallDiagram-069-28.png" alt="69-E8E7">
+</a>
+</div>
+<div id="diagram-SmallDiagram-070-29.png" class="move">
+<p>29. F4-E5</p>
+<a href="#diagram-SmallDiagram-070-29.png">
+<img class="diagram" src="SmallDiagram-070-29.png" alt="70-F4E5">
+</a>
+</div>
+<div id="diagram-SmallDiagram-071-30.png" class="move">
+<p>30. E7xC7</p>
+<a href="#diagram-SmallDiagram-071-30.png">
+<img class="diagram" src="SmallDiagram-071-30.png" alt="71-E7xC7">
+</a>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

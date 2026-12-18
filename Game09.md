@@ -22,6 +22,7 @@ I once had a game like this against an old acquaintance and rival.
 **4.e1e4	   e7e5**
 
 Diagr. 1
+![Diagram 1](chapters/Game09/LargeDiagram-001-8.png)
 
 So, the opening has been played.
 Let's add brief notes on the moves.
@@ -40,6 +41,7 @@ I don't think that Mojmir Hanes was intimidated by it, yet he decided to elimina
 **7.a2:a4      c7a5**
 
 Diagr. 2
+![Diagram 2](chapters/Game09/LargeDiagram-002-14.png)
 
 What could be more natural than move c7a5?
 However, lately I prefer to leave the c7 piece in place and play b6a5 in such positions.
@@ -59,6 +61,7 @@ I have never seen anything like it!
 **9.d3f5?!!?    ...**
 
 Diagr. 3
+![Diagram 3](chapters/Game09/LargeDiagram-003-17.png)
 
 Can anyone make sense of what's happening on the board?
 I certainly can't.
@@ -75,6 +78,7 @@ Here is White's idea!
 *11.e5:c5       ...*
 
 Diagr. 4
+![Diagram 4](chapters/Game09/LargeDiagram-004-21.png)
 
 Here, the weakness of the dark squares in Black's camp makes itself felt!
 How Mojmir Hanes foresaw this is beyond me!
@@ -89,6 +93,7 @@ I didn't calculate any further, intuitively rejected this line, and in the game 
 **10.f3:d5       ...**
 
 Diagr. 5
+![Diagram 5](chapters/Game09/LargeDiagram-005-19.png)
 
 White threatens c3e5, so at this point I considered only the bulletproof 10...e8e7.
 Note that after 10...e8e7, the dashing cavalry attack c3e5 & d4f6 fails for White, because the prospective white king is lost on b8, leaving Black with an extra piece.
@@ -101,6 +106,7 @@ What is its point?
 *11.c1b2!       ...*
 
 Diagr. 6
+![Diagram 6](chapters/Game09/LargeDiagram-006-21.png)
 
 White stops b6a5 because of b3a4.
 Now Black's a3 piece has no access to the b2 square and gets trapped.
@@ -118,6 +124,7 @@ Now White cannot play d5:f5?? because of d7d5, 0:2.
 *13.a4:a2       e5:c5*
 
 Diagr. 7
+![Diagram 7](chapters/Game09/LargeDiagram-007-26.png)
 
 The light squares in White's camp have been laid bare, like the bed of a dried-up mountain stream.
 
@@ -132,6 +139,7 @@ The position holds numerous possibilities for both sides; let us examine one of 
 *16.b5b6        ...*
 
 Diagr. 8
+![Diagram 8](chapters/Game09/LargeDiagram-008-31.png)
 
 The white piece on b6 appears lost after a8a7 and a6a5, yet White unexpectedly spots an inconspicuous combination:
 
@@ -142,6 +150,7 @@ The white piece on b6 appears lost after a8a7 and a6a5, yet White unexpectedly s
 *20.b6:b8       ...*
 
 Diagr. 9
+![Diagram 9](chapters/Game09/LargeDiagram-009-39.png)
 
 The funniest part is that it’s the doomed b6 checker that delivers the decisive blow!
 Black can trap the white king, but remains a piece down.
@@ -151,6 +160,7 @@ Given this, in diagram 8, instead of 16...a8a7?, it is better for Black to play 
 However, let us return to the main line of the game and diagram 5.
 
 Diagr. 5
+![Diagram 5](chapters/Game09/LargeDiagram-005-19.png)
 
 So, as we can see, the tenacious 10...e8e7 leads to a very tough, grinding battle where it's easy to slip up.
 But what might an attentive reader have noticed in the comments above?
@@ -165,6 +175,7 @@ If you didn't find it, here it is:
 **12.b3:b1      b5:h3**
 
 Diagr. 10
+![Diagram 10](chapters/Game09/LargeDiagram-010-24.png)
 
 That's it.
 Black is two pieces up and captures the white piece on d7.
