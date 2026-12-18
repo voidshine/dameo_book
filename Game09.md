@@ -12,7 +12,7 @@ Game URL:
 In Dameo there are often long, tense games between opponents of roughly equal strength, but sometimes very short ones occur as well.
 Naturally, I’m not taking into account games with gross mistakes on the 5th move, after which the outcome is already a foregone conclusion.
 No, I mean short but eventful games, where both opponents enter into a hand-to-hand combat based on tactical strikes right from the start.
-The balance of the game is immediately destroyed, there’s no time to think about positional principles or play cautiously.
+The balance of the game is immediately destroyed, there’s no time to think about positional principles or cautious play.
 There’s only one task – to outwit your opponent right here and now, at this very moment.
 I once had a game like this against an old acquaintance and rival.
 
@@ -34,7 +34,7 @@ Indeed, the white piece on e2 looks backward and sluggish, while White's center 
 **5.b1a2	   b7a6**
 
 Still, Black keeps an eye on the a4 square, pretending to prepare an invasion.
-I don't think, that Mojmir Hanes was intimidated by it, yet he decided to eliminate the issue immediately by exchanging.
+I don't think that Mojmir Hanes was intimidated by it, yet he decided to eliminate the issue immediately by exchanging.
 
 **6.c2a4       a5:a3**
 **7.a2:a4      c7a5**
@@ -110,7 +110,7 @@ Not everyone enjoys playing under such pressure, so it is better for Black to av
 How?
 The light squares in White's position are weak, and this factor must be exploited!
 
-*11...          b6a5! (despite all obstacles!)*
+*11...          b6a5!* (despite all obstacles!)
 *12.b3a4        e7e5!*
 
 Now White cannot play d5:f5?? because of d7d5, 0:2.
@@ -183,4 +183,3 @@ As for me, for some reason, 10...d7b5 etched itself into my memory and stayed on
 Honestly, I have no idea how I discovered this move.
 Maybe insights like that really come from above, straight from the Universe.
 Well, I'm just glad someone’s looking out for us sometimes and pointing us in the right direction...
-
