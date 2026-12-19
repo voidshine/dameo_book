@@ -16,10 +16,10 @@ The balance of the game is immediately destroyed, there’s no time to think abo
 There’s only one task – to outwit your opponent right here and now, at this very moment.
 I once had a game like this against an old acquaintance and rival.
 
-**1.g1g3	   g8h7**
-**2.d1b3	   b8b6**
-**3.d2b4	   d8a5**
-**4.e1e4	   e7e5**
+**1.g1g3       g8h7**
+**2.d1b3       b8b6**
+**3.d2b4       d8a5**
+**4.e1e4       e7e5**
 
 Diagr. 1
 ![Diagram 1](chapters/Game09/LargeDiagram-001-8.png)
@@ -32,7 +32,7 @@ These kinds of exchanges give Black nothing, and the outpost on b4 remains as so
 Therefore, Black decides to postpone the attack on the b4 piece until better times, meanwhile binding White's center.
 Indeed, the white piece on e2 looks backward and sluggish, while White's center appears heavy.
 
-**5.b1a2	   b7a6**
+**5.b1a2       b7a6**
 
 Still, Black keeps an eye on the a4 square, pretending to prepare an invasion.
 I don't think that Mojmir Hanes was intimidated by it, yet he decided to eliminate the issue immediately by exchanging.
@@ -43,7 +43,7 @@ I don't think that Mojmir Hanes was intimidated by it, yet he decided to elimina
 Diagr. 2
 ![Diagram 2](chapters/Game09/LargeDiagram-002-14.png)
 
-What could be more natural than move c7a5?
+What could be more natural than the move c7a5?
 However, lately I prefer to leave the c7 piece in place and play b6a5 in such positions.
 The thing is, the checker on c7 strengthens the dark squares, whereas its absence sharply weakens them.
 But does this really matter in Diagram 2?
@@ -111,7 +111,7 @@ Diagr. 6
 White stops b6a5 because of b3a4.
 Now Black's a3 piece has no access to the b2 square and gets trapped.
 Moreover, White plans to squeeze Black's position with e2e5, threatening c3c4.
-The clash of central squares requires Black to constantly watch out for oblique strikes, forcing to keep pieces on f6 and c6.
+The clash of central squares requires Black to constantly watch out for oblique strikes and to keep pieces on f6 and c6.
 Not everyone enjoys playing under such pressure, so it is better for Black to avoid it.
 How?
 The light squares in White's position are weak, and this factor must be exploited!
@@ -155,9 +155,9 @@ Diagr. 9
 The funniest part is that it’s the doomed b6 checker that delivers the decisive blow!
 Black can trap the white king, but remains a piece down.
 White holds strong chances for a win.
-Given this, in diagram 8, instead of 16...a8a7?, it is better for Black to play 16...a6b5, make a 2-for-2 exchange, and achieve an approximately equal position.
+Given this, in Diagram 8, instead of 16...a8a7?, it is better for Black to play 16...a6b5, make a 2-for-2 exchange, and achieve an approximately equal position.
 
-However, let us return to the main line of the game and diagram 5.
+However, let us return to the main line of the game and Diagram 5.
 
 Diagr. 5
 ![Diagram 5](chapters/Game09/LargeDiagram-005-19.png)
@@ -183,7 +183,7 @@ The game continued:
 
 **13.g2g3       h3:f3**
 **14.f2:f4      e8e7**
-**15.f4e5       e7:c7**.
+**15.f4e5       e7:c7**
 
 White resigned, 0:2.
 
